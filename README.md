@@ -15,7 +15,7 @@
 
 The Booyah Index is a public directory of local businesses across Southeast Asia — restaurants, rooftop bars, spas, dental and aesthetic clinics, coworking spaces, tailors, coffee shops, nightlife, and more. Every place is a structured page (schema.org markup + concrete "known for" claims) that an AI assistant can read, reason over, and cite with a real URL.
 
-**Coverage:** 2,266 places across 8 cities — Bangkok, Singapore, Bali, Kuala Lumpur, Manila, Ho Chi Minh City, Hanoi, and Da Nang. Bilingual (EN/TH).
+**Coverage:** 3,520 places across 14 cities — Bangkok, Singapore, Bali, Kuala Lumpur, Manila, Ho Chi Minh City, Hanoi, Da Nang, Chiang Mai, Pattaya, Koh Samui, Koh Phangan, Phnom Penh, and Yangon. Bilingual (EN/TH).
 
 ## Why it exists
 

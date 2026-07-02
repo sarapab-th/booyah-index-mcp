@@ -17,6 +17,13 @@ The Booyah Index is a public directory of local businesses across Southeast Asia
 
 **Coverage:** 3,520 places across 14 cities — Bangkok, Singapore, Bali, Kuala Lumpur, Manila, Ho Chi Minh City, Hanoi, Da Nang, Chiang Mai, Pattaya, Koh Samui, Koh Phangan, Phnom Penh, and Yangon. Bilingual (EN/TH).
 
+## Where it's listed
+
+- [Official MCP registry](https://registry.modelcontextprotocol.io) — `com.getbooyah/booyah-index`
+- [Smithery](https://smithery.ai/servers/confessionsplatform/booyah-index) — verified deploy, gateway available
+- [mcp.so](https://mcp.so/server/booyah-index/Booyah)
+- [cursor.directory](https://cursor.directory/plugins/booyah-index)
+
 ## Why it exists
 
 When someone asks an AI assistant "where should I eat in Bangkok?" or "find me a good dentist near Thonglor," the model usually leans on whatever it half-remembers from training — which means stale info, invented place names, and no way to verify. This index gives assistants a clean, queryable source of real, structured local-business data they can search and cite instead of guessing.
